@@ -1,0 +1,129 @@
+body {
+  background-color: #f0f0f0;
+  font-family: Arial, sans-serif;
+}
+
+/* ana kutu ortada dursun diye */
+#container {
+  width: 400px;
+  margin: 50px auto;
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px gray;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+.ekle-kismi {
+  margin-bottom: 10px;
+}
+
+#input {
+  width: 280px;
+  padding: 8px;
+  font-size: 15px;
+}
+
+#ekleBtn {
+  padding: 8px 15px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+#ekleBtn:hover {
+  background-color: #45a049;
+}
+
+/* sayac ile filtre yan yana olsun */
+.ust-kisim {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#sayac {
+  color: gray;
+  font-size: 13px;
+}
+
+#filtre {
+  padding: 4px;
+}
+
+ul {
+  padding: 0;
+}
+
+li {
+  list-style: none;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  font-size: 16px;
+}
+
+li:hover {
+  background-color: #f9f9f9;
+}
+
+/* tamamlanan gorevlerin ustu cizik olcak */
+.tamamlandi {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* eklenme tarihi kucuk gozuksun */
+.tarih {
+  display: block;
+  font-size: 11px;
+  color: #999;
+  margin-left: 22px;
+  text-decoration: none;
+}
+
+.silBtn {
+  float: right;
+  background-color: red;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 3px;
+  padding: 3px 8px;
+}
+
+.silBtn:hover {
+  background-color: darkred;
+}
+
+#bosYazi {
+  text-align: center;
+  color: #aaa;
+}
+
+.ipucu {
+  font-size: 11px;
+  color: #aaa;
+  text-align: center;
+}
+
+#hepsiniSilBtn {
+  display: block;
+  margin: 10px auto 0 auto;
+  background-color: white;
+  color: red;
+  border: 1px solid red;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+#hepsiniSilBtn:hover {
+  background-color: red;
+  color: white;
+}

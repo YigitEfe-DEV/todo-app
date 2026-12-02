@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Todo App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ana kutu -->
+<div id="container">
+  <h1>Yapılacaklar Listem</h1>
+
+  <!-- gorev ekleme kısmı -->
+  <div class="ekle-kismi">
+    <input type="text" id="input" placeholder="bir gorev yaz...">
+    <button id="ekleBtn" onclick="gorevEkle()">Ekle</button>
+  </div>
+
+  <!-- filtre kismi -->
+  <div class="ust-kisim">
+    <p id="sayac">0 gorev var</p>
+    <select id="filtre" onchange="listeyiGoster()">
+      <option value="hepsi">Hepsi</option>
+      <option value="yapilmadi">Yapılmayanlar</option>
+      <option value="yapildi">Yapılanlar</option>
+    </select>
+  </div>
+
+  <ul id="liste">
+    <!-- buraya js ile li eklenicek -->
+  </ul>
+
+  <p id="bosYazi">hic gorev yok :)</p>
+
+  <p class="ipucu">duzenlemek icin goreve cift tikla</p>
+
+  <button id="hepsiniSilBtn" onclick="hepsiniSil()">Hepsini Sil</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
