@@ -37,6 +37,7 @@ todo-app/
 ├── index.html   # sayfa yapısı
 ├── style.css    # tasarım
 ├── script.js    # uygulama mantığı ve localStorage
+├── LEARNING.md  # JavaScript öğrenme notlarım
 └── LICENSE
 ```
 
