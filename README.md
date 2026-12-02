@@ -1,20 +1,49 @@
-# Todo App
+# 📝 Todo App
 
-html css ve js ile yaptigim basit bir todo uygulamasi
+HTML, CSS ve saf JavaScript ile yazılmış, kurulum gerektirmeyen basit bir yapılacaklar listesi uygulaması.
 
-## nasil calisir
-index.html dosyasini tarayicida acin
+![HTML](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
-## ozellikler
-- gorev ekleme (enter ile de oluyo)
-- gorev silme
-- tamamlandi olarak isaretleme
-- cift tiklayip gorevi duzenleme
-- yapilanlar / yapilmayanlar filtresi
-- gorevin eklenme tarihi
-- ayni gorevi iki kere eklemeyi engelleme
-- hepsini silme
-- localstorage ile kaydetme
+## ✨ Özellikler
 
-## lisans
-MIT
+- ➕ **Görev ekleme**: butonla ya da `Enter` tuşuyla
+- ✅ **Tamamlandı olarak işaretleme**: tamamlanan görevlerin üstü çizilir
+- ✏️ **Düzenleme**: göreve çift tıklayarak metnini değiştirme
+- 🗑️ **Silme**: tek tek ya da onay alarak hepsini birden
+- 🔍 **Filtreleme**: Hepsi / Yapılanlar / Yapılmayanlar
+- 🕒 **Eklenme tarihi**: her görevin altında görünür
+- 🚫 **Tekrar engelleme**: aynı görev iki kez eklenemez (büyük/küçük harf fark etmez)
+- 📊 **Sayaç**: toplam görev ve biten görev sayısı
+- 💾 **Kalıcı kayıt**: görevler `localStorage`'da saklanır, sayfa yenilenince kaybolmaz
+
+## 🚀 Kullanım
+
+Kurulum veya bağımlılık yok.
+
+```bash
+git clone https://github.com/YigitEfe-DEV/todo-app.git
+cd todo-app
+```
+
+Sonra `index.html` dosyasını tarayıcıda açman yeterli.
+
+## 📁 Proje Yapısı
+
+```
+todo-app/
+├── index.html   # sayfa yapısı
+├── style.css    # tasarım
+├── script.js    # uygulama mantığı ve localStorage
+└── LICENSE
+```
+
+## 🤝 Katkıda Bulunma
+
+Önerilere ve pull request'lere açığım. Bir hata bulursan ya da fikrin varsa [issue](https://github.com/YigitEfe-DEV/todo-app/issues) açabilirsin.
+
+## 📄 Lisans
+
+Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
